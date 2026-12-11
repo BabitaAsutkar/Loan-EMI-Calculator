@@ -1,10 +1,18 @@
 # Loan EMI Calculator
+**[GitHub Repository](https://github.com/BabitaAsutkar/Loan-EMI-calculator)** | **[Open in CodeSandbox](https://codesandbox.io/p/github/BabitaAsutkar/Loan-EMI-calculator/main)**
 
-**[Live Demo Link Placeholder]** — _Add your CodeSandbox, Vercel, or Netlify URL here._
 
-A clean, zero-UI-dependency Loan EMI Calculator built with React, Vite, and plain responsive CSS. Designed with strict input validation, predictable rounding, and full unit, component, and E2E test coverage.
+A clean, zero-UI-dependency Loan EMI Calculator built with React, Vite, and plain responsive CSS. Designed with strict input validation, predictable rounding, accessible loading/error feedback, and unit, component, and E2E test coverage.
 
 ---
+## Project Structure
+
+- `src/utils/emiCalculator.js` — Pure functions for input sanitization, boundary validation, EMI math, and `en-IN` INR formatting.
+- `src/components/EmiCalculator.jsx` — Accessible React component with `Calculate EMI` loading feedback, `Years`/`Months` toggle, and `Reset`.
+- `src/components/EmiCalculator.css` — Mobile-first responsive CSS tested at `375px`, `768px`, and `1280px` with zero horizontal overflow.
+- `src/utils/emiCalculator.test.js` & `src/components/EmiCalculator.test.jsx` — Vitest + React Testing Library unit and integration tests (`21` tests).
+- `tests/emi.spec.js` — Standalone Playwright E2E suite for desktop, tablet, and mobile viewports.
+
 
 ## How to Run Locally
 
